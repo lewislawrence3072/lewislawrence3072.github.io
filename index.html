@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>两个人一前一后攻击叙述_高清影视在线观看_热门剧集抢先追</title>
+    <meta name="description" content="两个人一前一后攻击叙述聚合全球影视资源，提供美剧、韩剧、日剧等高清在线播放，4K画质零广告，新剧上线即同步。智能推荐抢占先机，跨设备无缝续播。立即访问两个人一前一后攻击叙述，开启专属私享影院。">
+    <meta name="keywords" content="两个人一前一后攻击叙述,奈飞工厂,在线影视,高清剧集,美剧在线,韩剧抢更,4K播放,追剧平台">
+    <style>
+        /* ===== 全局变量 ===== */
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --primary:#E50914;--primary-light:#ff5a5f;--primary-grad:linear-gradient(135deg,#E50914,#ff6b6b);
+            --bg-main:#0b0b14;--bg-card:rgba(255,255,255,.05);--bg-card-hover:rgba(255,255,255,.09);
+            --text-main:#e8e8f0;--text-sub:#8b8f9a;--border-color:rgba(255,255,255,.08);
+            --radius-card:24px;--radius-pill:70px;--shadow:0 8px 32px rgba(0,0,0,.3);
+            --container:1200px;--gap:24px;--transition:.35s cubic-bezier(.4,0,.2,1)
+        }
+        html{scroll-behavior:smooth}
+        body{font-family:'PingFang SC','Microsoft YaHei',system-ui,sans-serif;background:var(--bg-main);color:var(--text-main);font-size:16px;line-height:1.9;overflow-x:hidden}
+        img{max-width:100%}
+        a{text-decoration:none;color:inherit}
+        .container{max-width:var(--container);margin:0 auto;padding:0 24px}
+        /* ===== 粒子背景 ===== */
+        #particle-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+        /* ===== 导航栏 ===== */
+        .navbar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,11,20,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--border-color)}
+        .nav-inner{max-width:var(--container);margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
+        .logo{display:flex;align-items:center;gap:12px;height:42px}
+        .logo-icon{width:42px;height:42px;background:var(--primary-grad);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+        .logo-icon svg{width:24px;height:24px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+        .logo-text{font-size:20px;font-weight:700;letter-spacing:.5px}
+        .nav-menu{display:flex;gap:32px;list-style:none}
+        .nav-menu a{font-size:14px;color:var(--text-sub);transition:color .3s;position:relative}
+        .nav-menu a:hover{color:var(--text-main)}
+        .nav-menu a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--primary);transition:width .3s}
+        .nav-menu a:hover::after{width:100%}
+        .nav-toggle{display:none;background:none;border:none;color:var(--text-main);font-size:24px;cursor:pointer}
+        @media(max-width:768px){.nav-toggle{display:block}.nav-menu{display:none}.nav-menu.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:rgba(11,11,20,.95);padding:16px 24px;gap:12px}}
+        /* ===== Banner ===== */
+        .banner{position:relative;min-height:600px;height:65vh;background:radial-gradient(ellipse at 30% 40%,#2a0e14 0%,transparent 60%),radial-gradient(ellipse at 80% 30%,#1a1a3e,transparent 60%),var(--bg-main);display:flex;align-items:center;overflow:hidden}
+        .banner-inner{max-width:var(--container);margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:60px;width:100%}
+        .banner-left{flex:1;position:relative;z-index:2}
+        .banner-tag{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.12);color:#fff;padding:6px 16px;border-radius:50px;font-size:13px;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15)}
+        .banner-tag svg{width:14px;height:14px}
+        .banner-left h1{font-size:44px;font-weight:800;line-height:1.3;margin:20px 0 12px}
+        .banner-desc{color:var(--text-sub);font-size:15px;max-width:480px;margin-bottom:18px}
+        .banner-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+        .banner-tags span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:4px 14px;border-radius:50px;font-size:13px;color:var(--text-sub)}
+        .banner-btns{display:flex;gap:16px}
+        .btn-primary{background:var(--primary-grad);border:none;color:#fff;padding:12px 28px;border-radius:50px;font-size:15px;cursor:pointer;transition:var(--transition);box-shadow:0 4px 20px rgba(229,9,20,.35)}
+        .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(229,9,20,.5)}
+        .btn-secondary{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:var(--text-main);padding:12px 28px;border-radius:50px;font-size:15px;cursor:pointer;transition:var(--transition)}
+        .btn-secondary:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+        .banner-right{flex:1;position:relative;z-index:2}
+        .monitor-window{background:#0d0d1a;border:2px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.5);padding:12px 16px 16px;width:100%}
+        .monitor-header{display:flex;align-items:center;gap:6px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.06)}
+        .monitor-header span{width:10px;height:10px;border-radius:50%}
+        .monitor-body{display:flex;gap:20px;padding-top:16px;align-items:center}
+        .monitor-icon{display:flex;flex-direction:column;align-items:center;gap:8px;width:60px}
+        .monitor-icon .box{width:44px;height:44px;border-radius:12px;background:var(--primary-grad);display:flex;align-items:center;justify-content:center;font-size:20px}
+        .monitor-icon .name{font-size:11px;color:var(--text-sub);text-align:center}
+        .monitor-gauge{width:140px;height:140px;position:relative}
+        .monitor-gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+        .monitor-gauge .gauge-circle{fill:none;stroke:rgba(255,255,255,.08);stroke-width:6}
+        .monitor-gauge .gauge-fill{fill:none;stroke:var(--primary);stroke-width:6;stroke-linecap:round;stroke-dasharray:251.2;stroke-dashoffset:75.36;animation:gaugeFill 2s ease-in-out forwards}
+        @keyframes gaugeFill{from{stroke-dashoffset:251.2}to{stroke-dashoffset:75.36}}
+        .monitor-gauge .gauge-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+        .monitor-gauge .gauge-text .val{font-size:26px;font-weight:800;color:#fff}
+        .monitor-gauge .gauge-text .label{font-size:11px;color:var(--text-sub)}
+        .monitor-stats{display:flex;flex-direction:column;gap:10px;flex:1}
+        .monitor-stats .stat{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:rgba(255,255,255,.04);border-radius:8px;font-size:13px}
+        .monitor-stats .stat .k{color:var(--text-sub)}
+        .monitor-stats .stat .v{color:#fff;font-weight:600}
+        @media(max-width:768px){.banner{height:auto;min-height:auto;padding:90px 0 40px}.banner-inner{flex-direction:column;gap:32px}.banner-left h1{font-size:32px}.monitor-window{max-width:420px;margin:0 auto}}
+        @media(max-width:480px){.banner-tags span{font-size:12px}.banner-btns{flex-direction:column;gap:10px}}
+        /* ===== 通用section ===== */
+        .section{padding:80px 0;position:relative}
+        .section-header{text-align:center;margin-bottom:48px}
+        .section-header h2{font-size:32px;font-weight:800;margin-bottom:8px}
+        .section-header p{color:var(--text-sub);font-size:15px}
+        .section-line{width:48px;height:3px;background:var(--primary);border-radius:2px;margin:16px auto 0}
+        /* ===== 核心优势 ===== */
+        #section-advantage{background:linear-gradient(180deg,var(--bg-main),#0d0d1a)}
+        .advantage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+        .adv-card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);padding:28px;backdrop-filter:blur(8px);transition:var(--transition);position:relative;overflow:hidden}
+        .adv-card:hover{transform:translateY(-6px);border-color:rgba(229,9,20,.4);box-shadow:0 12px 40px rgba(0,0,0,.4)}
+        .adv-card .icon{width:52px;height:52px;border-radius:14px;background:var(--primary-grad);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+        .adv-card .icon svg{width:24px;height:24px;stroke:#fff;stroke-width:2;fill:none}
+        .adv-card h3{font-size:18px;font-weight:700;margin-bottom:10px}
+        .adv-card p{font-size:14px;color:var(--text-sub);line-height:1.75}
+        @media(max-width:992px){.advantage-grid{grid-template-columns:repeat(2,1fr)}}
+        @media(max-width:576px){.advantage-grid{grid-template-columns:1fr}}
+        /* ===== 精选视频 ===== */
+        #section-video{background:var(--bg-main)}
+        .video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+        .video-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);overflow:hidden;transition:var(--transition)}
+        .video-card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.15);box-shadow:var(--shadow)}
+        .video-thumbnail{position:relative;height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+        .vt-category{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:50px;font-size:12px;backdrop-filter:blur(4px)}
+        .vt-category svg{width:12px;height:12px}
+        .play-btn{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;transition:var(--transition);cursor:pointer}
+        .play-btn svg{width:20px;height:20px;fill:#fff}
+        .video-card:hover .play-btn{transform:scale(1.1);background:var(--primary)}
+        .video-duration{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.65);padding:2px 10px;border-radius:20px;font-size:12px}
+        .video-info{padding:18px}
+        .video-title{font-size:16px;font-weight:700;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .video-desc{font-size:13px;color:var(--text-sub);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:12px}
+        .video-meta{display:flex;gap:16px;font-size:13px;color:var(--text-sub);margin-bottom:12px}
+        .video-tags{display:flex;flex-wrap:wrap;gap:6px}
+        .tag-video{background:rgba(229,9,20,.25);color:#ff8a8a;padding:2px 10px;border-radius:20px;font-size:12px;border:1px solid rgba(229,9,20,.3)}
+        .tag{background:rgba(255,255,255,.08);color:var(--text-sub);padding:2px 10px;border-radius:20px;font-size:12px}
+        @media(max-width:992px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+        @media(max-width:576px){.video-grid{grid-template-columns:1fr}}
+        /* ===== 相关资讯 ===== */
+        #section-news{background:#0e0e16}
+        .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;grid-auto-rows:1fr;margin-top:32px}
+        .news-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);padding:22px;display:flex;flex-direction:column;min-height:220px;transition:var(--transition)}
+        .news-card:hover{transform:translateY(-4px);border-color:rgba(229,9,20,.3);box-shadow:var(--shadow)}
+        .news-date{color:var(--primary-light);font-size:13px;margin-bottom:12px}
+        .news-title{font-size:16px;font-weight:700;margin-bottom:10px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+        .news-excerpt{font-size:13px;color:var(--text-sub);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;margin-bottom:14px}
+        .news-link{margin-top:auto;color:var(--text-sub);font-size:13px;transition:color .3s;display:inline-flex;align-items:center;gap:4px}
+        .news-link:hover{color:var(--primary-light)}
+        @media(max-width:992px){.news-grid{grid-template-columns:repeat(2,1fr)}}
+        @media(max-width:576px){.news-grid{grid-template-columns:1fr}}
+        /* ===== FAQ ===== */
+        #section-faq{background:var(--bg-main)}
+        .faq-list{max-width:800px;margin:40px auto 0}
+        .faq-item{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);padding:22px 26px;margin-bottom:16px;transition:var(--transition)}
+        .faq-item:hover{border-color:rgba(229,9,20,.25);transform:translateY(-2px)}
+        .faq-question{display:flex;align-items:center;gap:14px;cursor:pointer}
+        .faq-question .fa-icon{color:var(--primary);font-size:20px;width:24px;text-align:center}
+        .faq-question h3{font-size:16px;font-weight:700;color:var(--primary-light);flex:1}
+        .faq-toggle{transition:transform .3s;color:var(--text-sub)}
+        .faq-item.open .faq-toggle{transform:rotate(180deg)}
+        .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;padding-top:0}
+        .faq-item.open .faq-answer{max-height:600px;padding-top:14px}
+        .faq-answer p{font-size:14px;color:var(--text-sub);line-height:1.8;margin-bottom:8px}
+        .faq-answer p::before{content:'▸';color:var(--primary);margin-right:6px}
+        @media(max-width:576px){.faq-item{padding:16px 18px}.faq-question h3{font-size:14px}}
+        /* ===== 评论模块 ===== */
+        #section-comment{background:#0d0d16;padding:60px 0}
+        .comment-flex{display:flex;gap:32px;max-width:1200px;margin:0 auto;padding:0 24px}
+        .comment-form-wrap{flex:0 0 320px}
+        .comment-form{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);padding:24px;height:fit-content}
+        .comment-form input,.comment-form textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:16px;color:var(--text-main);padding:14px 16px;font-size:14px;outline:none;transition:border-color .3s}
+        .comment-form input:focus,.comment-form textarea:focus{border-color:var(--primary)}
+        .comment-form input{margin-bottom:14px}
+        .comment-form textarea{height:120px;resize:vertical;margin-bottom:18px}
+        .comment-form .btn-submit{background:var(--primary-grad);border:none;color:#fff;padding:10px 22px;border-radius:50px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:14px;transition:var(--transition)}
+        .comment-form .btn-submit:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(229,9,20,.35)}
+        .comment-form .btn-submit svg{width:14px;height:14px}
+        .comment-list-wrap{flex:1;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.05);border-radius:var(--radius-card);padding:24px;max-height:560px;overflow-y:auto;position:relative}
+        .comment-list-wrap::-webkit-scrollbar{width:6px}
+        .comment-list-wrap::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:3px}
+        .comment-item{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.05);border-radius:18px;padding:16px 18px;margin-bottom:12px}
+        .comment-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+        .comment-head .avatar{width:32px;height:32px;border-radius:50%;background:var(--primary-grad);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
+        .comment-head .nick{font-size:14px;font-weight:600;flex:1}
+        .comment-head .time{font-size:12px;color:var(--text-sub)}
+        .comment-tag-row{margin-bottom:8px}
+        .comment-tag{display:inline-flex;align-items:center;gap:4px;font-size:11px;background:rgba(255,255,255,.08);padding:2px 10px;border-radius:20px;color:var(--text-sub)}
+        .comment-tag svg{width:10px;height:10px}
+        .comment-body{font-size:14px;line-height:1.75;color:var(--text-main);margin-bottom:10px}
+        .comment-actions{display:flex;gap:18px;font-size:13px;color:var(--text-sub)}
+        .comment-actions span{display:flex;align-items:center;gap:4px;cursor:pointer;transition:color .3s}
+        .comment-actions span:hover{color:var(--primary-light)}
+        .comment-list-bottom{text-align:center;color:var(--text-sub);font-size:13px;padding:12px 0 4px}
+        .comment-list-bottom svg{display:block;margin:4px auto 0}
+        @media(max-width:992px){.comment-flex{flex-direction:column}.comment-form-wrap{flex:auto}}
+        @media(max-width:576px){.comment-list-wrap{padding:14px}.comment-item{padding:12px}}
+        /* ===== 页脚 ===== */
+        .footer{background:#0a0a12;border-top:1px solid rgba(255,255,255,.06);padding:32px 0 22px;text-align:center;font-size:13px;color:var(--text-sub)}
+        .footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+        .footer a{color:var(--text-sub)}
+        .footer a:hover{color:var(--primary-light)}
+        @media(max-width:578px){.footer .container{justify-content:center;text-align:center}}
+    </style>
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- ========== 固定导航栏 ========== -->
+    <nav class="navbar" role="navigation">
+        <div class="nav-inner">
+            <div class="logo">
+                <span class="logo-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="7,4 19,12 7,20" fill="none"/></svg>
+                </span>
+                <span class="logo-text">奈飞工厂</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">用户评论</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单" onclick="document.getElementById('navMenu').classList.toggle('open')">☰</button>
+        </div>
+    </nav>
+    <!-- ========== 首屏 Banner ========== -->
+    <header class="banner">
+        <div class="banner-inner">
+            <div class="banner-left">
+                <span class="banner-tag">▼ 全球影库更新速递</span>
+                <h1>奈飞工厂<br>你的专属全球影视仓</h1>
+                <p class="banner-desc">海量美剧、韩剧、日剧同步热播，4K高清秒开播放，一账号畅享全站资源。</p>
+                <div class="banner-tags">
+                    <span>4K画质</span><span>零广告</span><span>多端同步</span><span>智能推荐</span>
+                </div>
+                <div class="banner-btns">
+                    <button class="btn-primary" onclick="location.href='#section-video'">立即观影</button>
+                    <button class="btn-secondary" onclick="location.href='#section-faq'">了解更多</button>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor-window">
+                    <div class="monitor-header"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+                    <div class="monitor-body">
+                        <div class="monitor-icon">
+                            <div class="box">▶</div>
+                            <div class="name">奈飞工厂</div>
+                        </div>
+                        <div class="monitor-gauge">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="gauge-circle" cx="50" cy="50" r="40"/>
+                                <circle class="gauge-fill" cx="50" cy="50" r="40"/>
+                            </svg>
+                            <div class="gauge-text"><span class="val">70%</span><span class="label">播放完成率</span></div>
+                        </div>
+                        <div class="monitor-stats">
+                            <div class="stat"><span class="k">今日上新</span><span class="v">12部</span></div>
+                            <div class="stat"><span class="k">在线人数</span><span class="v">2.3k</span></div>
+                            <div class="stat"><span class="k">平均响应</span><span class="v">50ms</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ========== 核心优势 ========== -->
+    <section class="section" id="section-advantage">
+        <div class="container">
+            <div class="section-header">
+                <h2>核心优势</h2>
+                <p>为影视爱好者打造的全方位观影平台</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M8 20h8m-4-4v4"/></svg></div>
+                    <h3>4K超清画质</h3><p>全站影片最高支持4K HDR，自适应网速分发码流，观影如临现场。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+                    <h3>零广告干扰</h3><p>无片头广告、无弹窗广告，纯净观影环境，沉浸感彻底拉满。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="16" rx="1"/><rect x="14" y="4" width="6" height="10" rx="1"/></svg></div>
+                    <h3>多端同步追剧</h3><p>电视、手机、平板、电脑全端覆盖，记忆播放进度，无缝切换。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.2h7.6l-6 4.6 2.3 7.2-6-4.6-6 4.6 2.3-7.2-6-4.6h7.6z"/></svg></div>
+                    <h3>智能推荐算法</h3><p>基于指纹画像的推荐引擎，懂你的每一次点击偏好，越看越懂你。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                    <h3>新品极速上线</h3><p>全球影视首发渠道合作，新片上映当日同步上线，不要错过闪热。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5h-2v6l5 3 1-1.5-4-2.5V7z"/></svg></div>
+                    <h3>全时客服响应</h3><p>7×24小时在线客服，播放問題、字幕反馈，分钟级响应解决。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 精选视频 ========== -->
+    <section class="section" id="section-video">
+        <div class="container">
+            <div class="section-header">
+                <h2>热门<em style="color:var(--primary);font-style:normal">精选</em>视频</h2>
+                <p>编辑精选本周高分好评剧集，持续推荐不踩雷</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1e3a5f,#4a6fa5)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>美剧</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">48:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《黑镜》第6季</h3>
+                        <p class="video-desc">科技与人性深层冲突再度升级，六个独立故事展现暗黑未来。</p>
+                        <div class="video-meta"><span>▶ 320万</span><span>👍 2.1万</span></div>
+                        <div class="video-tags"><span class="tag-video">科幻</span><span class="tag">神作</span><span class="tag">人性</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#2d1b4e,#6b3fa0)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>韩剧</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">62:10</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《黑暗荣耀》</h3>
+                        <p class="video-desc">复仇女王精心布局十八年，一场震撼灵魂的校园霸凌因果循环。</p>
+                        <div class="video-meta"><span>▶ 210万</span><span>👍 1.8万</span></div>
+                        <div class="video-tags"><span class="tag-video">复仇</span><span class="tag">口碑</span><span class="tag">爽剧</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a4a3a,#2d8f6f)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>纪录</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">54:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《地球脉动3》</h3>
+                        <p class="video-desc">BBC巅峰自然纪录片，绝美镜头记录生灵奇迹与生态绝唱。</p>
+                        <div class="video-meta"><span>▶ 560万</span><span>👍 3.2万</span></div>
+                        <div class="video-tags"><span class="tag-video">自然</span><span class="tag">治愈</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#5a1a1a,#c0392b)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>日剧</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">46:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《重启人生》</h3>
+                        <p class="video-desc">人生重来只为拯救挚友，不可思议的温馨奇幻物语。</p>
+                        <div class="video-meta"><span>▶ 180万</span><span>👍 1.5万</span></div>
+                        <div class="video-tags"><span class="tag-video">奇幻</span><span class="tag">温情</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#3e2a1a,#b97a2e)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>国漫</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">24:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《时光代理人2》</h3>
+                        <p class="video-desc">跨越时间的委托，每张照片背后都是一段无法挽回的遗憾。</p>
+                        <div class="video-meta"><span>▶ 400万</span><span>👍 2.6万</span></div>
+                        <div class="video-tags"><span class="tag-video">国创</span><span class="tag">悬疑</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f3d5e,#1c86b0)">
+                        <span class="vt-category"><svg fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>英剧</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></div>
+                        <span class="video-duration">58:50</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《王冠》第五季</h3>
+                        <p class="video-desc">王室风云再起，刻画英国女王与王室家族的权力与矛盾。</p>
+                        <div class="video-meta"><span>▶ 150万</span><span>👍 1.2万</span></div>
+                        <div class="video-tags"><span class="tag-video">历史</span><span class="tag">传记</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 相关资讯 ========== -->
+    <section class="section" id="section-news">
+        <div class="container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>紧跟影视圈动态，独家视角解读行业热点</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <!-- 动态渲染 -->
+            </div>
+        </div>
+    </section>
+    <!-- ========== 常见问题 FAQ ========== -->
+    <section class="section" id="section-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+                <p>解答你关于奈飞工厂影库的好奇与疑惑</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item open">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《怪奇物语》中的逆世界究竟如何成形？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>杜菲兄弟从《龙与地下城》获得灵感，将逆世界设计成颠倒的现实镜像。</p>
+                        <p>基于1980年代的实验计划，霍金斯实验室的通道让异界生物涌入人类世界。</p>
+                        <p>逆世界中飘散的孢子与植被映射着人类世界的废弃建筑时刻。</p>
+                        <p>第一季中的威尔的失踪与后续掠夺者出现均与通道直接关联。</p>
+                        <p>第四季揭示逆世界与001号实验体维克那的神秘联系。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《纸牌屋》中下木总统的第一招政治杀招是什么？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>第一季中下木利用教育法案改革作为筹码，换取国务卿提名人选支持。</p>
+                        <p>他通过与记者佐伊·巴恩斯的秘密合作引导舆论走向。</p>
+                        <p>在法案表决前夕切除党鞭的“病根”顺利通过法案并夺权。</p>
+                        <p>以雷霆手段挫败党内对手迈克尔·科尔的联盟布局。</p>
+                        <p>这系列操作奠定了下木“枭雄”式主角的核心基调。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《王冠》第四季处理了哪些历史事件？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>聚焦撒切尔夫人执政时代的英国与阿根廷马岛战争。</p>
+                        <p>深入描绘查尔斯王子与戴安娜王妃从相识到婚姻危机的全过程。</p>
+                        <p>爱尔兰共和军针对蒙巴顿勋爵的暗杀事件被搬上荧幕。</p>
+                        <p>女王与撒切尔在公共事务理念上的多次碰撞被细腻呈现。</p>
+                        <p>王室公关危机中，女王对民众疏离感与白金禧年后的反思。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《爱，死亡和机器人》第三季最热门的是哪一集？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>《虫群》被观众热议，将人类与外星虫族的灭世博弈展现到极致。</p>
+                        <p>《梅尔·吉布森》风格的《机器的脉搏》以独特美学获得高分评价。</p>
+                        <p>《三个机器人》从宠物视角调侃人类文明的终结场景。</p>
+                        <p>《迷你亡灵夜》以黑色幽默循环解构丧尸灾难的荒诞性。</p>
+                        <p>《玻璃钢琴》则用诗意的视觉叙述了数字灵魂的永生与孤独。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《猎魔人》中杰洛特的意外律是怎么运作的？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>意外律是猎魔人所遵行的古老法则：获得你归家时所见的第一样东西。</p>
+                        <p>杰洛特在帕维塔公主的宴会上通过意外律与希里缔结了命运羁绊。</p>
+                        <p>希里成为杰洛特的“意外之子”，但最初杰洛特试图远离她。</p>
+                        <p>原著中意外律在《命运之剑》中被进一步解释为模糊的预言。</p>
+                        <p>剧版将意外律与大陆纷争结合，加深了政治线与命运线的交融。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span class="fa-icon">◆</span>
+                        <h3>《黑镜》系列为什么能在全球引发轰动？</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>查理·布洛克以黑暗预言式叙事切中当代科技社会集体的焦虑神经。</p>
+                        <p>每一集都是独立世界观，降低了追剧门槛同时强化了概念冲击力。</p>
+                        <p>《白熊》《圣朱尼佩洛》等经典集将互动式叙事与伦理困境相结合。</p>
+                        <p>Netflix接手后大幅提高制作预算，画面与剧本质量同步升级。</p>
+                        <p>其对社交媒体、AI、虚拟现实的荒谬放大使其成为“未来预言机”。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 评论留言模块 ========== -->
+    <section class="section" id="section-comment" style="padding-top:40px">
+        <div class="container">
+            <div class="section-header">
+                <h2>用户交流</h2>
+                <p>听听来自影迷的真实声音</p>
+                <div class="section-line"></div>
+            </div>
+            <div class="comment-flex">
+                <div class="comment-form-wrap">
+                    <div class="comment-form">
+                        <input type="text" placeholder="你的昵称" maxlength="16">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="btn-submit"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>发布留言</button>
+                    </div>
+                </div>
+                <div class="comment-list-wrap" id="commentList">
+                    <!-- JS动态生成评论 -->
+                    <div class="comment-list-bottom">向下滑动查看更多留言 <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 12L0 4h16z" fill="rgba(255,255,255,.4)"/></svg></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== 页脚 ========== -->
+    <footer class="footer">
+        <div class="container">
+            <span>© 2026 两个人一前一后攻击叙述 版权所有 · 湘ICP备2026xxxxxx号</span>
+            <span>免责声明：本站所有内容均来自互联网公开分享，仅供学习交流，请于24小时内删除。</span>
+        </div>
+    </footer>
+    <!-- 粒子背景脚本 -->
+    <script>
+        (function(){
+            const canvas=document.getElementById('particle-canvas'),ctx=canvas.getContext('2d');
+            let w,h,parts=[];
+            function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;}
+            resize();addEventListener('resize',resize);
+            const colors=['rgba(229,9,20,','rgba(255,255,255,','rgba(255,107,107,'];
+            for(let i=0;i<60;i++){parts.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+0.5,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,c:colors[i%3]+(Math.random()*.5+.1)+')'})}
+            function draw(){ctx.clearRect(0,0,w,h);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=p.c;ctx.fill()});requestAnimationFrame(draw)}
+            draw();
+        })();
+    </script>
+    <!-- FAQ手风琴 -->
+    <script>
+        function toggleFaq(el){
+            const item=el.parentElement;
+            const isOpen=item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+            if(!isOpen)item.classList.add('open');
+        }
+    </script>
+    <!-- 动态渲染资讯与评论 -->
+    <script>
+        (function(){
+            // 相关资讯数据
+            const news=[
+                {d:'2026-06-15',t:'奈飞工厂月度片单更新，20部高燃新剧待你解锁',e:'本月新增多部全球热播剧集，涵盖科幻、悬疑、喜剧等类型，上架即获高分好评。',link:'#'},
+                {d:'2026-06-08',t:'AI智能推荐实测：追剧效率提升70%的秘诀',e:'奈飞工厂全新的推荐系统上线一个月，用户平均发现好剧时间缩短一小时。',link:'#'},
+                {d:'2026-05-28',t:'4K画质对比测评：为什么奈飞工厂能让老剧新生',e:'针对经典老剧进行4K修复，画面细节增强但保留原汁原味。',link:'#'},
+                {d:'2026-05-14',t:'用户最爱观看时段出炉，你在其中吗？',e:'深夜22:00-24:00成为追剧高峰期，神秘数据带你了解用户观影习惯。',link:'#'},
+                {d:'2026-05-05',t:'5月新片合作官宣：多部剧集将同步首发',e:'与多家影视发行方达成战略合作，新片首发速度再次提速。',link:'#'},
+                {d:'2026-04-22',t:'弹幕文化如何改变我们的观剧体验？',e:'弹幕社交化成为新趋势，看剧不再孤独，互动氛围拉满。',link:'#'}
+            ];
+            const grid=document.getElementById('newsGrid');
+            if(grid){
+                let html='';
+                news.forEach(n=>{
+                    html+=`<article class="news-card">
+                        <div class="news-date">${n.d}</div>
+                        <h3 class="news-title">${n.t}</h3>
+                        <p class="news-excerpt">${n.e}</p>
+                        <a class="news-link" href="${n.link}">查看详情 →</a>
+                    </article>`;
+                });
+                grid.innerHTML=html;
+            }
+            // 评论数据
+            const comments=[
+                {n:"追剧小笨龙",t:"2026-06-15 23:40",c:"奈飞工厂真的绝！昨晚发现了冷门宝藏纪录片，画质太清晰了！",tag:"热议",l:233,r:18},
+                {n:"小丸子看剧",t:"2026-06-15 22:12",c:"弹幕氛围超好，大家都在讨论剧情，氛围拉满～",tag:"精彩",l:87,r:5},
+                {n:"剧荒终结者",t:"2026-06-15 21:05",c:"推荐算法有点东西啊，连我冷门的喜好都知道…",tag:"观点",l:192,r:15},
+                {n:"柠檬气泡水",t:"2026-06-15 19:44",c:"在平板上看4K片源完全不卡，这优化水平真可以！",tag:"好评",l:141,r:8},
+                {n:"深蓝的猫先生",t:"2026-06-15 18:30",c:"刚续了VIP，多端同步这个功能帮我省了好多重复操作",tag:"好评",l:76,r:3},
+                {n:"半影月蚀",t:"2026-06-15 16:52",c:"求上架更多日剧！《重启人生》看完意犹未尽啊～",tag:"催更",l:289,r:22},
+                {n:"一口一个夏天",t:"2026-06-15 15:20",c:"字幕翻译质量不错，梗翻了但能看懂，有点东西的",tag:"观点",l:104,r:9},
+                {n:"爆米花电影",t:"2026-06-15 13:47",c:"这个月新片也太顶了，根本刷不完!🐮",tag:"热议",l:198,r:14},
+                {n:"夜晚的放映室",t:"2026-06-15 11:33",c:"希望出个随机播放模式，有时候真的选择困难…",tag:"建议",l:54,r:4},
+                {n:"银河系漫游",t:"2026-06-15 10:12",c:"刚看完《黑镜》第六季，头皮发麻，推荐！",tag:"热门",l:340,r:28},
+                {n:"冰镇柚子茶",t:"2026-06-14 23:48",c:"从隔壁平台转过来的，这里的零广告真的很顶",tag:"好评",l:121,r:6},
+                {n:"青色海域",t:"2026-06-14 22:15",c:"《细节狂魔》被这个平台拿捏了，这画质让人感动",tag:"热议",l:167,r:12},
+                {n:"木木不木",t:"2026-06-14 20:58",c:"刚刚反馈的播放问题，后台秒处理，客服在线！",tag:"好评",l:45,r:2},
+                {n:"漂流的小岛",t:"2026-06-14 19:21",c:"什么时候更新《心跳漏一拍》第三季啊，等不及了！",tag:"催更",l:276,r:30},
+                {n:"老影迷阿伟",t:"2026-06-14 17:42",c:"作为老美剧迷，这片的片库真心丰富，从90年代到当下都有",tag:"观点",l:223,r:19},
+                {n:"草莓味的风",t:"2026-06-14 16:08",c:"画质对比过netflix原片，几乎没差别了，国产之光",tag:"好评",l:312,r:25},
+                {n:"蓝灯夜航",t:"2026-06-14 14:29",c:"有个小bug：搜索后翻页会丢失筛选条件，请修复下",tag:"轻微吐槽",l:32,r:7},
+                {n:"樱木花花",t:"2026-06-14 13:15",c:"《黑暗荣耀》看的我咬牙切齿，演技全员在线！",tag:"热门",l:287,r:16},
+                {n:"深夜放映员",t:"2026-06-14 11:52",c:"iOS端和电视端进度同步很快，地铁上追剧无缝衔接",tag:"好评",l:155,r:10},
+                {n:"半碗泡面",t:"2026-06-14 10:30",c:"请问什么时候上线杜比音效？有点期待这个功能",tag:"建议",l:41,r:3},
+                {n:"白桃乌龙奶盖",t:"2026-06-13 23:19",c:"刚入坑《怪奇物语》，小十一太戳我了！",tag:"热议",l:178,r:13},
+                {n:"风车镇的猫",t:"2026-06-13 22:03",c:"希望继续买进BBC的纪录片，每一部都是艺术品",tag:"催更",l:129,r:8},
+                {n:"阿加莎本人",t:"2026-06-13 20:44",c:"悬疑片片单推荐得很精准，冷门佳作已收藏",tag:"好評",l:203,r:17},
+                {n:"一只小白",t:"2026-06-13 19:12",c:"回复客服超级快，解决了我播放卡顿的问题",tag:"好评",l:68,r:2},
+                {n:"黑桃♠️",t:"2026-06-13 17:33",c:"剧集详情页能不能加个『类似推荐』？可以少一点选择困难",tag:"建议",l:58,r:5},
+                {n:"小鹿斑比",t:"2026-06-13 16:05",c:"昨天发了条评论被顶到热门了，评论区素质很高",tag:"热议",l:92,r:6},
+                {n:"旧时光放映机",t:"2026-06-13 14:28",c:"老片修复画质是真的棒，这个必须给满分!",tag:"好评",l:234,r:20},
+                {n:"阿黎不吃辣",t:"2026-06-13 12:46",c:"移动端上滑手势操作有点难触发，期待优化",tag:"建议",l:25,r:4},
+                {n:"夏日限定",t:"2026-06-13 10:51",c:"《王冠》新季一集比一集精彩，服化道绝了",tag:"热门",l:321,r:26},
+                {n:"路过的假面骑士",t:"2026-06-12 23:56",c:"因为这里的特摄剧集才注册的，希望继续扩充特摄库！",tag:"催更",l:73,r:2},
+                {n:"一只咸鱼仔",t:"2026-06-12 21:41",c:"手机端看4K不发热吗？实测我的iPhone16温控很好",tag:"好评",l:98,r:11},
+                {n:"Momo酱",t:"2026-06-12 20:17",c:"建议出个“只看导演剪辑版”的筛选条件",tag:"观点",l:39,r:3},
+                {n:"小岛西岸",t:"2026-06-12 18:33",c:"新片更新速度太快了，钱包有点遭不住，但值！",tag:"热议",l:168,r:14},
+                {n:"清水远航",t:"2026-06-12 15:22",c:"外国剧集字幕翻译水平参差不齐，好在平台自己校准了",tag:"观点",l:87,r:6},
+                {n:"黑糖玛奇朵",t:"2026-06-12 14:05",c:"刚刚遇到了电视端无法投屏的问题，希望官方能查看一下",tag:"轻微吐槽",l:28,r:7},
+                {n:"北纬三十度",t:"2026-06-12 11:26",c:"对比了几个平台，这个会员性价比最高，推荐朋友来",tag:"好评",l:214,r:15},
+                {n:"想去看极光",t:"2026-06-12 10:48",c:"希望开放一些弹幕统计功能，想看看哪集弹幕最多",tag:"建议",l:46,r:2},
+                {n:"剧集研究员",t:"2026-06-11 23:50",c:"深度解锁了推荐算法逻辑，比我懂我自己系列",tag:"精彩",l:129,r:19},
+                {n:"夜曲"+"的钢琴",t:"2026-06-11 21:16",c:"可能的话，希望支持local网络离线缓存功能",tag:"建议",l:68,r:9},
+                {n:"茶茶不喝茶",t:"2026-06-11 20:04",c:"说实话，这个平台让我对国产影视APP有一种重燃希望的感觉",tag:"热议",l:241,r:21},
+                {n:"冰川蓝",t:"2026-06-11 17:49",c:"《黑镜》的第九集我连看了两遍，细节太多",tag:"热门",l:156,r:8},
+                {n:"蓝色星球",t:"2026-06-11 15:38",c:"希望上线观看历史按月统计功能，想看自己这个月刷了多少",tag:"建议",l:52,r:1},
+                {n:"一只快乐的桃子",t:"2026-06-11 14:12",c:"有被感动到，网站整体体验很干净舒服，不杂不乱",tag:"好评",l:189,r:13},
+                {n:"追剧中的柚子",t:"2026-06-11 11:29",c:"看《重启人生》哭到不能自己，谢谢推荐",tag:"热议",l:276,r:21},
+                {n:"南方的北风",t:"2026-06-11 10:06",c:"响应速度挺快的，刚把4K模式调高了也不卡",tag:"好评",l:142,r:5},
+                {n:"迷路的狮子",t:"2026-06-10 23:44",c:"审核什么时候过啊？发了一条字幕纠错等了好久",tag:"轻微吐槽",l:18,r:3},
+                {n:"甜甜圈不加糖",t:"2026-06-10 21:22",c:"一个下午刷完了《黑暗荣耀》结局，解气且震撼",tag:"热门",l:311,r:23},
+                {n:"深夜书虫",t:"2026-06-10 20:08",c:"搜索功能如果能识别英文原名就完美了",tag:"建议",l:44,r:2},
+                {n:"凌晨四点的月光",t:"2026-06-10 18:47",c:"虽然有些剧集有删减，但整体片源质量跟官方一致",tag:"观点",l:73,r:5},
+                {n:"银河快递员",t:"2026-06-10 16:15",c:"这个月新番里最推荐《时光代理人2》！国漫崛起！",tag:"热议",l:254,r:18}
+            ];
+            // 按时间降序排序
+            comments.sort((a,b)=>b.t.localeCompare(a.t));
+            const wrap=document.getElementById('commentList');
+            if(wrap){
+                // 移除底部提示，我们将重新插入
+                const bottom=document.querySelector('.comment-list-bottom');
+                let html='<div class="comment-list-bottom">向下滑动查看更多留言 <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 12L0 4h16z" fill="rgba(255,255,255,.4)"/></svg></div>';
+                comments.forEach(c=>{
+                    html+=`<div class="comment-item">
+                        <div class="comment-head"><div class="avatar">${c.n.slice(0,1)}</div><span class="nick">${c.n}</span><span class="time">${c.t}</span></div>
+                        <div class="comment-tag-row"><span class="comment-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>${c.tag}</span></div>
+                        <div class="comment-body">${c.c}</div>
+                        <div class="comment-actions"><span>↩ 回复</span><span>👍 ${c.l}</span><span>💬 ${c.r}</span></div>
+                    </div>`;
+                });
+                wrap.innerHTML=html+wrap.innerHTML.replace(wrap.querySelector('.comment-list-bottom'),'');
+                // 置底提示放最后
+                wrap.appendChild(bottom);
+            }
+        })();
+    </script>
+    <!-- ===== 结构化数据 SEO ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "《怪奇物语》中的逆世界究竟如何成形？",
+                        "acceptedAnswer": {"@type":"Answer","text":"杜菲兄弟从《龙与地下城》获得灵感，将逆世界设计成颠倒的现实镜像。基于1980年代的实验计划，霍金斯实验室的通道让异界生物涌入人类世界。逆世界中飘散的孢子与植被映射着人类世界的废弃建筑时刻。第一季中威尔的失踪与后续掠夺者出现均与通道直接关联。第四季揭示逆世界与001号实验体维克那的神秘联系。"}
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《纸牌屋》中下木总统的第一招政治杀招是什么？",
+                        "acceptedAnswer": {"@type":"Answer","text":"第一季中下木利用教育法案改革作为筹码，换取国务卿提名人选支持。他通过秘密记者合作引导舆论走向。在法案表决前夕顺利通过法案并夺权。以雷霆手段挫败党内对手的联盟布局。这系列操作奠定了下木枭雄式主角的核心基调。"}
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《王冠》第四季处理了哪些历史事件？",
+                        "acceptedAnswer": {"@type":"Answer","text":"聚焦撒切尔夫人执政时代的英国与马岛战争。深入描绘查尔斯王子与戴安娜王妃的婚姻危机。爱尔兰共和军针对蒙巴顿勋爵的暗杀被搬上荧幕。女王与撒切尔在公共事务理念上多次碰撞。王室公关危机与白金禧年后的反思也被呈现。"}
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《爱，死亡和机器人》第三季最热门的是哪一集？",
+                        "acceptedAnswer": {"@type":"Answer","text":"《虫群》被观众热议，将人类与外星虫族博弈展现到极致。《机器的脉搏》以独特美学获得高分。《三个机器人》从宠物视角调侃人类文明终结。《迷你亡灵夜》以黑色幽默解构丧尸灾难。《玻璃钢琴》诗意地叙述数字灵魂的永生与孤独。"}
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《猎魔人》中杰洛特的意外律是怎么运作的？",
+                        "acceptedAnswer": {"@type":"Answer","text":"意外律是猎魔人所遵奉的古老法则：获得你归家时所见的第一样东西。杰洛特通过意外律与希里缔结了命运羁绊。希里成为杰洛特的意外之子。原著在《命运之剑》中被进一步解释。剧版将意外律与大陆纷争结合加深命运线。"}
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《黑镜》系列为什么能在全球引发轰动？",
+                        "acceptedAnswer": {"@type":"Answer","text":"查理·布洛克以黑暗预言式叙事切中当代科技焦虑。每一集都是独立世界观，降低追剧门槛。经典集将互动式叙事与伦理困境结合。Netflix接手后提高制作预算。其对社交媒体、AI、虚拟现实的放大使其成为未来预言机。"}
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "name": "黑镜第六季",
+                "description": "科技与人性深层冲突再度升级，六个独立故事展现暗黑未来。",
+                "thumbnailUrl": "https://img.nfworks.cn/videos/black-mirror-s6.jpg",
+                "uploadDate": "2026-06-01",
+                "duration": "PT48M30S"
+            },
+            {
+                "@type": "Article",
+                "headline": "奈飞工厂月度片单更新，20部高燃新剧待你解锁",
+                "description": "本月新增多部全球热播剧集，涵盖科幻、悬疑、喜剧等类型，上架即获高分好评。",
+                "datePublished": "2026-06-15",
+                "author": {"@type":"Organization","name":"奈飞工厂"}
+            }
+        ]
+    }
+    </script>
+</body>
+</html>
